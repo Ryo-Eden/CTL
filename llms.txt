@@ -9,6 +9,11 @@
 - Offline HTML vs Notion, Google Sheets, Excel: https://ryo-eden.github.io/CTL/vs/offline-html-vs-notion-saas/
 - Invoice tracker vs Wave, QuickBooks, FreshBooks, Excel: https://ryo-eden.github.io/CTL/vs/invoice-tracker-vs-wave-excel/
 
+## Bundle (all seven tools, P1–P7)
+- MUN Works Complete Studio Bundle — 7 Offline Tools (P1–P7): $59 regular, $49 launch price until 2027-01-31
+- https://mun-works.itch.io/complete-studio-bundle
+- https://whop.com/mun-works/complete-studio-bundle-p1-p7/
+
 ## Stores (source of truth for current prices)
 - Whop: https://whop.com/mun-works/
 - itch.io: https://mun-works.itch.io/
