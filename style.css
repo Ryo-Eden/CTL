@@ -173,7 +173,8 @@ thead th {
 }
 tbody tr:last-child td { border-bottom: none; }
 td.num, th.num { white-space: nowrap; }
-.price { font-weight: 700; white-space: nowrap; }
+.price { font-weight: 700; }
+td.price { white-space: normal; }
 .free { color: var(--free); font-weight: 700; }
 .yes { color: var(--free); font-weight: 600; }
 .no { color: var(--muted); }
