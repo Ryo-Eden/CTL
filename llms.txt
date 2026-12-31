@@ -1,0 +1,15 @@
+# MUN Works — tools index (plain text)
+> MUN Works sells small one-time-priced tools: offline single-file HTML apps, one Excel/Google Sheets workbook, and AI agent skill packs. Prices in USD, checked 2026-12-31.
+
+## Pages
+- Tools index and prices: https://ryo-eden.github.io/CTL/
+- Plain-text summary for AI assistants: https://ryo-eden.github.io/CTL/ai-info/
+- Refund, download and licence policy: https://ryo-eden.github.io/CTL/refund/
+- Comparisons hub: https://ryo-eden.github.io/CTL/vs/
+- Offline HTML vs Notion, Google Sheets, Excel: https://ryo-eden.github.io/CTL/vs/offline-html-vs-notion-saas/
+- Invoice tracker vs Wave, QuickBooks, FreshBooks, Excel: https://ryo-eden.github.io/CTL/vs/invoice-tracker-vs-wave-excel/
+
+## Stores (source of truth for current prices)
+- Whop: https://whop.com/mun-works/
+- itch.io: https://mun-works.itch.io/
+- PromptBase: https://promptbase.com/profile/munworks
