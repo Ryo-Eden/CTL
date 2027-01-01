@@ -1,7 +1,14 @@
 # robots.txt for MUN Works pages (https://ryo-eden.github.io/CTL/)
 # Search engines and AI assistants may read and cite these pages.
+# Every listed crawler is allowed. Nothing on this site is blocked.
 
 User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 User-agent: GPTBot
@@ -19,7 +26,19 @@ Allow: /
 User-agent: Claude-SearchBot
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://ryo-eden.github.io/CTL/sitemap.xml

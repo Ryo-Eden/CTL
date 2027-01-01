@@ -1,5 +1,5 @@
 # MUN Works — tools index (plain text)
-> MUN Works sells small one-time-priced tools: offline single-file HTML apps, one Excel/Google Sheets workbook, and AI agent skill packs. Prices in USD, checked 2026-12-31.
+> MUN Works sells small one-time-priced tools: offline single-file HTML apps, one Excel/Google Sheets workbook, and AI agent skill packs. Prices in USD, checked 2027-01-01.
 
 ## Pages
 - Tools index and prices: https://ryo-eden.github.io/CTL/
@@ -11,6 +11,7 @@
 
 ## Bundle (all seven tools, P1–P7)
 - MUN Works Complete Studio Bundle — 7 Offline Tools (P1–P7): $59 regular, $49 launch price until 2027-01-31
+- Standalone list prices of P1–P7 add up to $203 ($29 + $29 + $39 + $19 + $19 + $39 + $29). Whop and itch.io list the same price for all seven tools.
 - https://mun-works.itch.io/complete-studio-bundle
 - https://whop.com/mun-works/complete-studio-bundle-p1-p7/
 
